@@ -1,4 +1,4 @@
-## 📋 To-Do List App
+# 📋 To-Do List App
 
 A clean, simple, and productive to-do list app built with HTML, CSS, and vanilla JavaScript.
 Features include task creation, categories, due dates, filters, completion toggles, editing, deleting, drag-and-drop sorting, and local storage persistence.
@@ -7,9 +7,7 @@ Features include task creation, categories, due dates, filters, completion toggl
 
 ## 🚀 Live Demo
 
-Frontend:
-
-Backend:
+Frontend (Netlify link): https://uendi-polished-todo-list.netlify.app/
 
 ---
 
